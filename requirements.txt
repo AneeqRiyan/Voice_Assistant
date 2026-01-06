@@ -1,0 +1,35 @@
+#"""
+#Requirements installer for Voice Assistant
+#Run: pip install -r requirements.txt
+
+#For voice support, also run: python setup_voice.py
+#For LLM support, also run: python setup_llm.py
+#"""
+
+# Core dependencies (required)
+requests>=2.28.0
+python-dateutil>=2.8.2
+pyttsx3>=2.90
+
+# LLM support (optional but recommended)
+# For local LLM via Ollama
+# Ollama must be installed separately from https://ollama.ai
+requests>=2.28.0  # Already listed above, used for Ollama API
+
+# Voice input backends (optional but recommended)
+# Uncomment to enable voice recognition
+
+# For Vosk (offline, cross-platform)
+# vosk>=0.3.45
+# pocketsphinx>=0.1.15
+
+# For Windows Speech Recognition or general speech recognition
+# SpeechRecognition>=3.8.1
+
+# PyAudio (for microphone input)
+# Installation varies by platform - see SETUP.md
+# pyaudio>=0.2.13
+
+# Optional but recommended
+# numpy>=1.21.0
+

@@ -1,0 +1,223 @@
+[
+  {
+    "timestamp": "2025-12-23T15:27:24.875870",
+    "user": "What will the weather be like today in Marburg?",
+    "assistant": "The weather today in Marburg will be few clouds with temperatures between 3 and 5 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": "Marburg",
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2025-12-23T15:27:24.868966",
+        "location": "will the weather be like today in Marburg"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T15:27:24.882530",
+    "user": "What will the weather be on Friday in Frankfurt?",
+    "assistant": "The weather friday in Frankfurt will be clear sky with temperatures between 4 and 8 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": "Frankfurt",
+      "date_ref": "friday",
+      "appointment_details": {
+        "date": "2025-12-23T15:27:24.880515",
+        "location": "will the weather be on Friday in Frankfurt"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T15:27:24.887818",
+    "user": "Will it rain there on Saturday?",
+    "assistant": "The weather saturday in there will be rain with temperatures between 1 and 8 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": "there",
+      "date_ref": "saturday",
+      "appointment_details": {
+        "date": "2025-12-27T15:27:24.884397",
+        "location": "there on Saturday"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T15:27:25.372569",
+    "user": "Add an appointment titled Team Meeting for the 12th of January",
+    "assistant": "I've created an appointment titled 'Team Meeting for the 12th of January' on Sunday, January 12 at 10:00.",
+    "intent": "CALENDAR_CREATE",
+    "context": {
+      "location": null,
+      "date_ref": "12 January",
+      "appointment_details": {
+        "title": "Team Meeting for the 12th of January",
+        "date": "2025-01-12T00:00:00"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T15:27:25.619237",
+    "user": "Where is my next appointment?",
+    "assistant": "You don't have any upcoming appointments.",
+    "intent": "CALENDAR_LIST",
+    "context": {
+      "location": null,
+      "date_ref": null,
+      "appointment_details": {},
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T15:27:25.626668",
+    "user": "Change the location to Room 12 for my appointment",
+    "assistant": "I need to know which appointment to update. Can you specify?",
+    "intent": "CALENDAR_UPDATE",
+    "context": {
+      "location": null,
+      "date_ref": "12 for",
+      "appointment_details": {
+        "date": "2025-12-23T15:27:25.626668"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2025-12-23T22:26:57.362655",
+    "user": "What will the weather be like today in Marburg?",
+    "assistant": "The weather today in Marburg will be mist with temperatures between 1 and 8 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": "Marburg",
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2025-12-23T22:26:57.143825",
+        "location": "will the weather be like today in Marburg"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:07:12.743538",
+    "user": "when is my next appointment",
+    "assistant": "You don't have any upcoming appointments.",
+    "intent": "CALENDAR_LIST",
+    "context": {
+      "location": null,
+      "date_ref": null,
+      "appointment_details": {},
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:07:31.247252",
+    "user": "what is the wether like today?",
+    "assistant": "I'm not sure what you mean. I can help with weather information and calendar appointments.",
+    "intent": "UNKNOWN",
+    "context": {
+      "location": "is",
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2026-01-06T14:07:31.245252",
+        "location": "is the wether like today"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:07:43.218934",
+    "user": "how is the wether today",
+    "assistant": "I'm not sure what you mean. I can help with weather information and calendar appointments.",
+    "intent": "UNKNOWN",
+    "context": {
+      "location": null,
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2026-01-06T14:07:43.217933"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:07:56.672798",
+    "user": "what is the weather like today?",
+    "assistant": "The weather today in is will be rain with temperatures between 19 and 29 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": "is",
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2026-01-06T14:07:56.559907",
+        "location": "is the weather like today"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:08:24.959669",
+    "user": "how is the weather today",
+    "assistant": "The weather today in is will be rain with temperatures between 19 and 29 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": null,
+      "date_ref": "today",
+      "appointment_details": {
+        "date": "2026-01-06T14:08:24.958670"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:08:37.448587",
+    "user": "how is the weather for tomorrow",
+    "assistant": "The weather tomorrow in is will be thunderstorm with temperatures between 1 and 7 degrees Celsius.",
+    "intent": "WEATHER_QUERY",
+    "context": {
+      "location": null,
+      "date_ref": "tomorrow",
+      "appointment_details": {
+        "date": "2026-01-06T14:08:37.447587"
+      },
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:09:16.138329",
+    "user": "bye",
+    "assistant": "I'm not sure what you mean. I can help with weather information and calendar appointments.",
+    "intent": "UNKNOWN",
+    "context": {
+      "location": null,
+      "date_ref": null,
+      "appointment_details": {},
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:09:19.733959",
+    "user": "exit",
+    "assistant": "I'm not sure what you mean. I can help with weather information and calendar appointments.",
+    "intent": "UNKNOWN",
+    "context": {
+      "location": null,
+      "date_ref": null,
+      "appointment_details": {},
+      "event_id": null
+    }
+  },
+  {
+    "timestamp": "2026-01-06T14:09:29.168202",
+    "user": "goodbye",
+    "assistant": "I'm not sure what you mean. I can help with weather information and calendar appointments.",
+    "intent": "UNKNOWN",
+    "context": {
+      "location": null,
+      "date_ref": null,
+      "appointment_details": {},
+      "event_id": null
+    }
+  }
+]
